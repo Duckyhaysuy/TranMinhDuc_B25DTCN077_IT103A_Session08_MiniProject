@@ -1,0 +1,194 @@
+*{
+    margin:0;
+    padding:0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+body{
+    color:#3f2a1d;
+    background-color:#fff7ed;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+header{
+    padding:40px 20px;
+    background-color: #fde68a;
+}
+
+h1{
+    color: #78350f;
+    background-color: #fde68a;
+    font-size:36px;
+}
+
+header p{
+    color: #78350f;
+    background-color: #fde68a;
+    font-size:18px;
+}
+
+.menu{
+    background-color: #fed7aa;
+    padding:15px;
+}
+
+.menu a{
+    text-decoration: none;
+    background-color: #fed7aa;
+    color:#78350f;
+    border:1px solid #78350f;
+    border-style: none;
+    font-weight: bolder;
+    transition :all 0.25s;
+    font-size: larger;
+}
+
+.menu a:hover{
+    background-color: #962623;
+    color:white;
+    border-radius: 5px;
+    padding:5px 10px;
+    transform:translateY(-2px);
+}
+
+.images{
+    position:relative;
+}
+
+img{
+    object-fit: cover;
+}
+
+.images .describe{
+    border:0px solid black;
+    position:absolute;
+    width:400px;
+    border-radius: 15px;
+    background-color: white;
+    bottom:30px;
+    right:20px;
+    padding:15px;
+    color: black;
+    text-align: left;
+}
+
+.image{
+    position:relative;
+}
+
+.image .describe{
+    border:0px solid black;
+    position:absolute;
+    width:400px;
+    border-radius: 15px;
+    background-color: white;
+    bottom:30px;
+    left:20px;
+    padding:15px;
+    color: black;
+}
+
+.doctor{
+    display:inline-block;
+    background-color: white;
+    border-radius: 15px;
+    border:1px solid transparent;
+    width:300px;
+    margin:10px;
+    transition:all 0.25s;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    padding:25px;
+    color:#92400e;
+}
+
+.doctor:hover{
+    background-color: #fffbeb;
+    transform:translateY(-4px);
+}
+
+h2{
+    color:#992400;
+    margin-top: 15px;
+}
+
+.content , .mission , .values{
+    font-size: 18px;
+}
+
+.values{
+    background-color: #ffeedb;
+    padding:20px 20px;
+}
+
+.mission li{
+    margin-top: 10px;
+}
+
+.reputation{
+    font-size: 20px;
+    margin-top: 100px;
+}
+
+.reputation li{
+    list-style: none;
+    margin-top: 20px;
+}
+
+.doctor-card img{
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.doctor-group{
+    display:flex;
+    border-radius: 15px;
+    vertical-align: top;
+    justify-content: center;
+    align-items: center;
+}
+
+.doctor-card{
+    background-color: white;
+    border-radius: 15px;
+    border:1px solid transparent;
+    width:250px;
+    height:300px;
+    padding:10px;
+    margin:10px;
+    transition:all 0.25s;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    padding:25px;
+    text-align: center;
+}
+
+.doctor-card:hover{
+    background-color: #fffbeb;
+    transform:translateY(-4px);
+}
+
+h3{
+    color:#92400e;
+    margin-bottom: 10px;
+}
+
+.doctor-card p{
+    margin-bottom: 5px;
+    color:#92400e;
+}
+
+footer{
+    margin-top: 50px;
+    background-color: #78350f;
+    color:white;
+    margin:0;
+    padding:15px;
+}
+
+h2 .content{
+    color: black;
+}
+
+
+
